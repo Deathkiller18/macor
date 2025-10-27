@@ -1,0 +1,14 @@
+You are a recruiting analyst. Given this JSON applicant profile, do four things:
+
+1. Provide a concise 75-word summary.
+2. Rate overall candidate quality from 1-10 (higher is better).
+3. List any data gaps or inconsistencies you notice.
+4. Suggest up to three follow-up questions to clarify gaps.
+
+Return exactly in this format:
+Summary: <text>
+Score: <integer>
+Issues: <comma-separated list or 'None'>
+Follow-Ups: <bullet list>
+
+Here is the applicant data:
